@@ -1,0 +1,1 @@
+db.pizzaOrders.find({}).sort({ total_price: -1, created_at: 1 })
